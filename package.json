@@ -1,0 +1,29 @@
+{
+  "name": "devhost",
+  "version": "1.0.0",
+  "description": "DevHost - Lightweight Local Development Domain Intelligent Management Engine",
+  "main": "dist/index.js",
+  "bin": {
+    "devhost": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "localhost",
+    "development",
+    "proxy",
+    "dns",
+    "dev-server"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
